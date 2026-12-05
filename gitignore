@@ -1,0 +1,30 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments (if you create one)
+venv/
+.venv/
+env/
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Microsoft Word / Office temporary lock files (created while a document is open)
+~$*
+.~lock.*
+
+# Log and temporary files
+*.log
+*.tmp
